@@ -51,13 +51,13 @@ portfolio/
 Clone the repository:
 
 ```bash
-git clone https://github.com/simsamsie/Personal-Projects.git
+git clone https://github.com/simsamsie/simsamsie-portfolio.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd Personal-Projects
+cd simsamsie-portfolio
 ```
 
 Install dependencies:
