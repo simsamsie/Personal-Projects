@@ -51,8 +51,7 @@ portfolio/
 Clone the repository:
 
 ```bash
-git clone https://github.com/simsamsie/Personal-Projects
-.git
+git clone https://github.com/simsamsie/Personal-Projects.git
 ```
 
 Navigate to the project directory:
