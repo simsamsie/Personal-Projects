@@ -124,9 +124,9 @@ const skills = [
 const experiences = [
   {
     company: "Ivory Solution's · IvoryHunt",
-    role: "Freelance Java Backend Developer",
+    role: "Java Backend Developer",
     period: "Apr 2026 — Present",
-    location: "Remote",
+    location: "Freelance - Remote",
     points: [
       "Develop and maintain RESTful APIs using Java, Spring Boot, Spring MVC, and Spring Data JPA for recruitment and job-management workflows.",
       "Build backend modules for job profiles, candidate management, recruiter operations, and application status tracking.",

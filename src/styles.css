@@ -1122,7 +1122,7 @@ section[id] {
     display: block;
     margin-top: 5px;
 
-    color: var(--text-soft);
+    color: var(--text-secondary);
     font-size: 9px;
 }
 
